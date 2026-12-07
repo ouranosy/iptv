@@ -59,7 +59,7 @@ https://gcinemahls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="ChannelOne.ir" tvg-name="Channel One" tvg-logo="https://i.postimg.cc/Df1v1V8Q/images.jpg" group-title="Persian",Channel One
 #EXTVLCOPT:network-caching=500
 #EXTVLCOPT:http-reconnect=true
-https://ca-rt.onetv.app:8443/ChannelOne/index-0.m3u8?token=onetv202
+https://spf-cors-kanalyek.cfberry.workers.dev/?url=https://livestream.5centscdn.com/channelonehd/0d0dd9d8b4933ea5f0a3a9495707c004.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="CLASSICTV" tvg-name="Classic Tv" tvg-logo="https://i.postimg.cc/SKQ5hgGx/classic-tv.jpg" group-title="General",Classic Tv
 #EXTVLCOPT:network-caching=5000
 #EXTVLCOPT:http-reconnect=true
@@ -85,7 +85,7 @@ https://spf-onetv-9i4j.cfbanana.workers.dev/?url=https://ca-rt.onetv.app/EkranMo
 #EXTINF:-1 tvg-id="FX1" tvg-name="Fx1" tvg-logo="https://i.postimg.cc/cH3G4Yhk/IMG-0134.png" group-title="General",Fx1
 #EXTVLCOPT:network-caching=5000
 #EXTVLCOPT:http-reconnect=true
-https://fxtvhls.wns.live/hls/stream.m3u8
+https://fxhls.wns.live/hls/stream_fhd.m3u8
 #EXTINF:-1 tvg-id="FX2" tvg-name="Fx2" tvg-logo="https://i.postimg.cc/kMtVHZnD/fx2.jpg" group-title="General",Fx2
 #EXTVLCOPT:network-caching=5000
 #EXTVLCOPT:http-reconnect=true
